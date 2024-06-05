@@ -97,11 +97,11 @@ Replace `<YOUR_GITHUB_TOKEN>` and `<YOUR_HUGGING_FACE_TOKEN>` with your tokens.
 ## 2. Execution:
 Ensure the script is executed from the root directory:
 ```bash
-./run-all.sh [etl] [qa] <data_set_id>
+./run_all.sh [etl] [qa] <data_set_id>
 ```
 Example command to execute the ETL process:
 ```bash
-./run-all.sh etl SuperOrganization/WorldDataset
+./run_all.sh etl SuperOrganization/WorldDataset
 ```
 ## Script Workflow
 ### 1. Virtual Environment Setup:
