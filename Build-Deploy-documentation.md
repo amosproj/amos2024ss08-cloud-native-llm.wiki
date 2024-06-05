@@ -76,17 +76,17 @@ Host tinyx.nhr.fau.de
     ForwardX11Trusted no
 ```
 ### 4. Login:
-- First login to `csnhr.nhr.fau.de`.
-- Subsequently, `use tinyx.nhr.fau.de`.
+- First login to `ssh csnhr.fau.de`.
+- Subsequently, use `ssh tinyx.nhr.fau.de`.
 
 ### Python Configuration
 Load Python on the HPC cluster using the appropriate module command for your environment.
 
 # Running ETL and QA Processes
-The `run-all.sh` script automates environment setup, ETL (Extract, Transform, Load) processes, and QA (Question and Answer) generation tasks. Follow these steps to execute the script.
+The `run_all.sh` script automates environment setup, ETL (Extract, Transform, Load) processes, and QA (Question and Answer) generation tasks. Follow these steps to execute the script.
 
 ## Compatibility
-The `run-all.sh` script has been tested on Ubuntu 20.04 and is compatible with Linux and macOS.
+The `run_all.sh` script has been tested on Ubuntu 20.04 and is compatible with Linux and macOS.
 
 ## Prerequisites
 ### 1. Environment Variables:
@@ -104,7 +104,7 @@ Ensure the script is executed from the root directory:
 ```
 Example command to execute the ETL process:
 ```bash
-./run_all.sh etl SuperOrganization/WorldDataset
+./run_all.sh SuperOrganization/WorldDataset
 ```
 ## Script Workflow
 ### 1. Virtual Environment Setup:
