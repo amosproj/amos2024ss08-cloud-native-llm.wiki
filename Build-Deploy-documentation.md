@@ -85,6 +85,9 @@ Load Python on the HPC cluster using the appropriate module command for your env
 # Running ETL and QA Processes
 The `run-all.sh` script automates environment setup, ETL (Extract, Transform, Load) processes, and QA (Question and Answer) generation tasks. Follow these steps to execute the script.
 
+## Compatibility
+The `run-all.sh` script has been tested on Ubuntu 20.04 and is compatible with Linux and macOS.
+
 ## Prerequisites
 ### 1. Environment Variables:
 Create a `.env` file in the root directory with the following content:
