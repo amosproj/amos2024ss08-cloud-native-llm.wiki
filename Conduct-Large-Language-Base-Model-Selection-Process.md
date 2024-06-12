@@ -1,0 +1,41 @@
+- **Question Summary**: Identify and select the most suitable Large Language Base Model (LLM) for our project through a structured evaluation process. The selected LLM should excel in:
+  - Question Answering
+  - Text Generation
+  
+  The evaluation process should meet the following criteria:
+  - Aligns with the [project requirements](https://drive.google.com/file/d/1otSBfJhD_PUpM6JGu1OPcJxjLn7TLsvM/view) (PDF link).
+  - Covers general criteria (evaluation matrix, scoring system) and/or quantitative benchmark tests (ARC, HellaSwag, MMLU).
+  - References frameworks such as [Eleuther AI Language Model Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) and [HuggingFace LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard).
+  - Evaluates at least 3 base models based on:
+    - Language support
+    - License
+    - Model size
+    - Achievability
+    - Complexity of prompts for training
+    - Dataset requirements for retraining based on our use case
+
+- **Results**:
+  - **Model 1**: [Model Name]
+    - **Language Support**: [Details]
+    - **License**: [Details]
+    - **Model Size**: [Details]
+    - **Achievability**: [Details]
+    - **Prompt Complexity**: [Details]
+    - **Dataset Requirements**: [Details]
+  - **Model 2**: [Model Name]
+    - **Language Support**: [Details]
+    - **License**: [Details]
+    - **Model Size**: [Details]
+    - **Achievability**: [Details]
+    - **Prompt Complexity**: [Details]
+    - **Dataset Requirements**: [Details]
+  - **Model 3**: [Model Name]
+    - **Language Support**: [Details]
+    - **License**: [Details]
+    - **Model Size**: [Details]
+    - **Achievability**: [Details]
+    - **Prompt Complexity**: [Details]
+    - **Dataset Requirements**: [Details]
+
+- **Link to Original Issue**: [Conduct Large Language Base Model Selection Process Issue #19](https://github.com/orgs/amosproj/projects/57/views/2?pane=issue&itemId=62117005)
+- **Original Assignee**: grayJiaaoLi
