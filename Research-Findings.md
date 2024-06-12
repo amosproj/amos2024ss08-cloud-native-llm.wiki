@@ -1,5 +1,5 @@
 # Research Findings
 
 ## Table of Contents
-- [Impact of Social Media on Consumer Behavior](./Impact-of-Social-Media-on-Consumer-Behavior)
+- [Research Open-Source LLMs](./Research Open-Source LLMs)
 - [Trends in Remote Work](./Trends-in-Remote-Work)
