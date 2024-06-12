@@ -13,4 +13,4 @@
   - **Implementation Strategy**: Outline of how the chosen NER tool will be integrated into our data processing pipeline to enhance the model's understanding of CNCF-specific knowledge.
 
 - **Link to Original Issue**: [Research and Select a Suitable NER Tool or Library Issue #44](https://github.com/orgs/amosproj/projects/57/views/2?pane=issue&itemId=63753030)
-- **Original Assignee**: grayJiaaoLi
+- **Original Assignee**: Daniel Schaeffer
