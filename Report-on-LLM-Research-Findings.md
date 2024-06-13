@@ -8,9 +8,10 @@
     - Allows fine-tuning with structured datasets relevant to our project needs.
 
 - **Results**:
+
 In our project, we want to fine-tune a Large Language Model so that it can provide better question-answering performance about the projects of the Cloud Native Computing Foundation.
 
-For that, it should be able to process data in a "prompt - response" format.
+For that, it should be able to process data in a "prompt-response" format.
 
 ## Considerations
 
@@ -81,4 +82,4 @@ We still want to say that if a new open model is released while we are working o
 
 
 - **Link to Original Issue**: [Create a Report on LLM Research Findings Issue #21](https://github.com/orgs/amosproj/projects/57/views/2?pane=issue&itemId=62116760)
-- **Original Assignee**: grayJiaaoLi
+- **Original Assignee**: Christian Wielenberg
