@@ -7,16 +7,24 @@
   - Each LLM must be available under a permissive license (e.g., MIT, Apache 2.0).
 
 - **Results**:
-  - **GPT-3**: Known for its powerful language understanding and generation capabilities. Suitable for answering questions, explaining relationships, and making recommendations. Available under an open license.
-    - **Link to Resources**: [GPT-3 Documentation](https://openai.com/gpt-3)
-  - **GPT-Neo**: An open-source alternative to GPT-3, developed by EleutherAI. Offers similar capabilities with strong community support.
-    - **Link to Resources**: [GPT-Neo Documentation](https://www.eleuther.ai/projects/gpt-neo/)
-  - **BERT**: Developed by Google, BERT excels at understanding the context of words in search queries. Suitable for tasks requiring deep understanding of language nuances.
-    - **Link to Resources**: [BERT Documentation](https://github.com/google-research/bert)
-  - **Gemma**: Part of the research for this project, focusing on domain-specific applications and understanding complex relationships.
-    - **Link to Resources**: [Gemma Documentation](http://linktoGemmaDocumentation.com)
-  - **RoBERTa**: A robustly optimized version of BERT by Facebook AI, designed to improve performance on a variety of NLP tasks.
-    - **Link to Resources**: [RoBERTa Documentation](https://github.com/pytorch/fairseq/tree/master/examples/roberta)
+  - **Gemma**
+    - **License**: Apache 2.0
+    - **Documentation**: [Gemma Documentation](https://ai.google.dev/gemma)
+  - **Mixtral-8x22b-Instruct-v0.1**
+    - **License**: Apache 2.0
+    - **Documentation**: [Mixtral Documentation](https://huggingface.co/mistralai/Mixtral-8x22B-Instruct-v0.1)
+  - **Zephyr-ORPO-141b-A35b-v0.1**
+    - **License**: Apache 2.0
+    - **Documentation**: [Zephyr Documentation](https://huggingface.co/HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1)
+  - **Snowflake Arctic Instruct**
+    - **License**: Apache 2.0
+    - **Documentation**: [Snowflake Arctic Instruct Documentation](https://www.snowflake.com/en/data-cloud/arctic/)
 
-- **Link to Original Issue**: [Research Open-Source LLMs Issue #18](http://linktooriginalissue.com)
-- **Original Assignee**: grayJiaaoLi
+- **Resources**:
+  - [Choosing the Right Language Model for Your NLP Use Case](https://towardsdatascience.com/choosing-the-right-language-model-for-your-nlp-use-case-1288ef3c4929)
+  - [LLM Leaderboard](https://chat.lmsys.org/?leaderboard)
+  - [Open LLMs on GitHub](https://github.com/eugeneyan/open-llms)
+  - [Gemma Report](https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf)
+
+- **Link to Original Issue**: [Research Open-Source LLMs Issue #18](https://github.com/orgs/amosproj/projects/57/views/2?pane=issue&itemId=62116840)
+- **Original Assignee**: julioc-p
