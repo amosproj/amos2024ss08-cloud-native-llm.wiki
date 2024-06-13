@@ -93,4 +93,4 @@ The lmqg package provides a straightforward and lightweight resource for generat
 
 - **Link to Original Issue**: [Research Q&A Pairs Pipeline Issue #27](https://github.com/orgs/amosproj/projects/57/views/2?pane=issue&itemId=62916740)
 - **Original Assignee**: Daniel Schaeffer
-> 1. * 
+ 
