@@ -1,4 +1,4 @@
-# Research Open-Source LLMs
+
 
 - **Question Summary**: Identify potential open-source Large Language Models (LLMs) that can:
   - Answer natural language questions about CNCF projects and their documentation.
