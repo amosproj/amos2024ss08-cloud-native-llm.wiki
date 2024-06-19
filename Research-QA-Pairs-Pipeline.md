@@ -1,6 +1,6 @@
 
 
-- **Question Summary**: Research and design a reliable and efficient pipeline for processing Question-Answer (Q&A) pairs. The objective is to:
+- **Question**: Research and design a reliable and efficient pipeline for processing Question-Answer (Q&A) pairs. The objective is to:
   - Identify tools and solutions suitable for implementing the pipeline, aligning with previous data extraction methods.
   - Extract questions (Qs) and answers (As), perform matching, and prepare the data for training purposes.
   - Provide brief descriptions of the selected solution(s), citing relevant reference sources such as papers or articles.
