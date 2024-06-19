@@ -1,5 +1,5 @@
 
-- **Question Summary**: Compile a report summarizing the findings from our research on Large Language Models (LLMs). The report aims to:
+- **Question**: Compile a report summarizing the findings from our research on Large Language Models (LLMs). The report aims to:
   - Evaluate the strengths and weaknesses of each LLM candidate based on our evaluation process.
   - Recommend the best-suited LLM for our project, explaining the reasons behind our choice.
   - Ensure the selected LLM meets these basic requirements:
