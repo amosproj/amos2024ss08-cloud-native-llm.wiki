@@ -1,6 +1,6 @@
 
 
-- **Question Summary**: Research and select an appropriate Named Entity Recognition (NER) tool or library to enhance the quality of our training data. The goal is to ensure the model better understands CNCF-specific knowledge. The process should:
+- **Question**: Research and select an appropriate Named Entity Recognition (NER) tool or library to enhance the quality of our training data. The goal is to ensure the model better understands CNCF-specific knowledge. The process should:
   - Evaluate potential NER tools such as [Transformers by HuggingFace](https://huggingface.co/docs/transformers/main/en/task_summary#token-classification), [spaCy](https://spacy.io/usage/linguistic-features#named-entities), and [NLTK](https://www.nltk.org/book/ch07.html), among others.
   - Identify an approach that can automatically recognize entities and relationships using our data, possibly utilizing existing CNCF entities and their relationships.
 
