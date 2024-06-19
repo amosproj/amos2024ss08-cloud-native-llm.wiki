@@ -2,8 +2,6 @@ There are two main types of questions and answers:
 
 # Simple QA data:
 
-## Question 1:
-
 What is ML flow and for what is it used for?
 	
 "MLflow is an open-source platform designed to manage the end-to-end machine learning (ML) lifecycle. It is used by MLOps teams and data scientists. It provides tools for tracking experiments, packaging code into reproducible runs, and sharing and deploying models. Here's a breakdown of its main components and functionalities:
