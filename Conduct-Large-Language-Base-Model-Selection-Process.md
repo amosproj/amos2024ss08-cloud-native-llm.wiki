@@ -1,4 +1,4 @@
-- **Question Summary**: Identify and select the most suitable Large Language Base Model (LLM) for our project through a structured evaluation process. The selected LLM should excel in:
+- **Question**: Identify and select the most suitable Large Language Base Model (LLM) for our project through a structured evaluation process. The selected LLM should excel in:
   - Question Answering
   - Text Generation
   
