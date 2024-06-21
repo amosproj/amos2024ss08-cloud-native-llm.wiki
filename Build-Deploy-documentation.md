@@ -76,7 +76,7 @@ Host tinyx.nhr.fau.de
     ForwardX11Trusted no
 ```
 ### 4. Login:
-- First login to `ssh csnhr.fau.de`.
+- First login to `ssh csnhr.nhr.fau.de`.
 - Subsequently, use `ssh tinyx.nhr.fau.de`.
 
 ### Python Configuration
