@@ -338,3 +338,136 @@ Which of the following statements are **TRUE**? 
 - d. Hubble is optional and needs to be enabled when installing Cilium
 
 Answer: a, c, d
+
+What is the syntax of an API element?
+
+- a. The reasons for making calls
+- b. The relationship of the element to other elements
+- c. The rules for making calls and passing data
+
+Answer: c
+
+**True or False?** Information about reasons and relationships adds value to a syntax description.
+
+- a. True
+- b. False
+
+Answer: a
+
+Which of the following statements about Kubernetes label selectors is correct?
+
+    a. An empty label selector matches no objects.
+    b. A null label selector matches all objects.
+    c. matchExpressions and matchLabels are ORed together.
+    d. matchLabels is a map of {key, value} pairs.
+
+Answer: d
+
+Which of the following best describes the purpose of the Patch type in Kubernetes?
+
+    a. To define a label selector for Kubernetes resources.
+    b. To specify the body of a PATCH request.
+    c. To create a new resource in Kubernetes.
+    d. To delete a resource in Kubernetes.
+
+Answer: b
+
+Which of the following kubectl commands creates a Kubernetes resource from a URL?
+
+    a. kubectl apply -f ./my-manifest.yaml
+    b. kubectl apply -f ./dir
+    c. kubectl apply -f https://example.com/manifest.yaml
+    d. kubectl create deployment nginx --image=nginx
+
+Answer: c
+
+Which of the following statements is true about configuring kubeadm using a YAML configuration file?
+
+    a. A kubeadm config file can contain multiple configuration types separated by three dashes (---).
+    b. All configuration options must be provided in the kubeadm config file, as there are no defaults.
+    c. The kubeadm config file does not support overriding default values.
+    d. Providing unexpected configuration types in the config file will cause kubeadm to fail without any warnings.
+
+Answer: a
+
+Which of the following is a valid phase executed by the kubeadm init command?
+
+    a. Run post-flight checks
+    b. Create network policies
+    c. Generate static Pod manifest files for control plane components
+    d. Install custom addons
+
+Answer: c
+
+Which of the following statements about StatefulSets in Kubernetes is true?
+
+    a. StatefulSets do not provide stable network identities to their pods.
+    b. The serviceName field in StatefulSetSpec is optional.
+    c. Pods in a StatefulSet have unique identities based on their ordinal index.
+    d. The only allowed template.spec.restartPolicy value for a StatefulSet is "Never".
+
+Answer: c
+
+Which of the following is true about container runtimes in Kubernetes?
+
+    a. Kubernetes supports only containerd as its container runtime.
+    b. Containers are intended to be stateful and mutable.
+    c. RuntimeClass allows running different Pods with different container runtimes or different settings.
+    d. Container images should be modified directly to reflect any code changes.
+
+Answer: c
+
+What is a RuntimeClass in Kubernetes and how is it used?
+
+"RuntimeClass is a feature introduced in Kubernetes v1.20 [stable] that allows the selection of container runtime configurations to run a Pod's containers. It is used to provide different runtime configurations for different Pods, which can help balance performance and security needs. Here's a breakdown of its main components and functionalities:
+
+    Motivation:
+        Different RuntimeClass configurations can be set between different Pods to balance performance and security.
+        For example, Pods requiring high security can be scheduled to run in a container runtime that uses hardware virtualization for extra isolation at the cost of some overhead.
+
+    Setup:
+        Configure the Container Runtime Interface (CRI) implementation on nodes.
+        Create the corresponding RuntimeClass resources.
+
+    Configuration:
+        The RuntimeClass resource includes the name (metadata.name) and the handler (handler) fields.
+        RuntimeClass resources are non-namespaced and must be valid DNS subdomain names.
+
+    Usage:
+        Once configured, a RuntimeClass can be specified in the Pod spec via the runtimeClassName field.
+        If the specified RuntimeClass does not exist or cannot run the corresponding handler, the Pod will fail to run.
+
+    CRI Configuration:
+        Different CRI runtimes (e.g., containerd, CRI-O) have specific configuration methods for setting up runtime handlers.
+
+    Scheduling:
+        The scheduling field can be used to ensure Pods with a specific RuntimeClass are scheduled on nodes that support it.
+        This involves setting node labels and selectors to match the RuntimeClass requirements.
+
+Use Cases:
+
+    Performance vs. Security:
+        Different runtime configurations for balancing the needs of various workloads.
+    Consistency:
+        Ensure consistent runtime configurations across a cluster or heterogeneous node configurations.
+    Resource Allocation:
+        Efficiently allocate resources by specifying appropriate runtime settings.
+
+By utilizing RuntimeClass, Kubernetes users can fine-tune the execution environment of their Pods to meet specific performance and security requirements, making it a versatile tool for managing containerized workloads."
+
+
+Question:
+
+Which of the following best describes the purpose and functionality of RuntimeClass in Kubernetes?
+
+A. A feature for managing network policies between Pods to enhance security and performance.
+
+B. A feature for selecting container runtime configurations to balance performance and security needs for different Pods.
+
+C. A tool for automating the deployment of Kubernetes clusters across multiple cloud providers.
+
+D. A service for monitoring and logging container metrics and events in a Kubernetes cluster.
+
+Answer:
+
+B. A feature for selecting container runtime configurations to balance performance and security needs for different Pods.
