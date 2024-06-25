@@ -2,7 +2,7 @@ There are two main types of questions and answers:
 
 # Simple QA data:
 
-What is ML flow and for what is it used for?
+**What is ML flow and for what is it used for?**
 	
 "MLflow is an open-source platform designed to manage the end-to-end machine learning (ML) lifecycle. It is used by MLOps teams and data scientists. It provides tools for tracking experiments, packaging code into reproducible runs, and sharing and deploying models. Here's a breakdown of its main components and functionalities:
 1. MLflow Tracking:
@@ -34,7 +34,7 @@ MLflow integrates well with popular ML frameworks and libraries such as TensorFl
 By providing a unified interface for managing experiments, projects, and models, MLflow helps data scientists and ML engineers streamline their workflows, enhance productivity, and ensure the reliability and reproducibility of their ML solutions."
 
 
-How to quick start MLflow Tracking?	
+**How to quick start MLflow Tracking?	**
 
 "Step 1: Get MLflow
 
@@ -155,7 +155,8 @@ result[:4]
 ```
 Step 6 - View the Run in the MLflow UI
 In order to see the results of our run, we can navigate to the MLflow UI. Since we have already started the Tracking Server at http://localhost:8080/, we can simply navigate to that URL in our browser."
-What other CNCF projects integrate with MLflow and which CNCF projects are used in MLflow?	
+
+**What other CNCF projects integrate with MLflow and which CNCF projects are used in MLflow?**	
 
 "The Cloud Native Computing Foundation (CNCF) hosts numerous projects that can complement and integrate with MLflow to enhance the machine learning lifecycle, particularly in cloud-native environments. Here are some key CNCF projects that integrate well with MLflow and can be used to create robust ML pipelines:
 
