@@ -68,7 +68,7 @@ This dataset is available under the MIT license.
 
 The `Merged_QAs` dataset combines Q&A pairs from two primary sources: StackOverflow Q&A related to various projects within the CNCF (Cloud Native Computing Foundation) landscape and the `cncf-qa-dataset-for-llm-tuning` designed for fine-tuning large language models (LLMs).
 
-### StackOverflow Q&A Dataset for Various Projects
+### StackOverflow Q&A Dataset
 
 This dataset includes questions and their corresponding answers sourced from StackOverflow discussions pertaining to CNCF projects. Each entry is categorized under the respective project.
 
