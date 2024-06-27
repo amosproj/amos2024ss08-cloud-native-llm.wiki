@@ -16,7 +16,7 @@ This dataset is available under the MIT license.
 
 
 
-# 2. CNCF Raw Data for LLM Training
+# 2. CNCF Raw Dataset
 - **Description**: This dataset, named `cncf-raw-data-for-llm-training`, consists of markdown (MD) and PDF content extracted from various project repositories within the CNCF (Cloud Native Computing Foundation) landscape. The data was collected by fetching MD and PDF files from different CNCF project repositories and converting them into JSON format. This dataset is intended as raw data for training large language models (LLMs).
 
   The dataset includes the following two columns:
