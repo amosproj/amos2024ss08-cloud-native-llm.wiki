@@ -41,6 +41,7 @@ The user can interact with the LLM via the ChatUI, asking CNCF related questions
   - stackoverflow_QAs Dataset: This dataset includes Q&A pairs extracted from StackOverflow for CNCF projects, categorized by project name.
   - cncf-qa-dataset-for-llm-tuning Dataset: This dataset is formatted for LLM fine-tuning with QA-style data extracted from CNCF project PDFs and MDs, featuring questions, answers, and categorized metadata.
   - Merged_QAs Dataset: Combines Q&A pairs from stackoverflow_QAs and cncf-qa-dataset-for-llm-tuning. Used for diverse LLM fine-tuning with technical Q&As.
+  - Benchmark-Questions Dataset: This dataset consists of multiple-choice questions and answers sourced from CNCF online courses, designed to evaluate the performance of DeepCNCF by assessing its understanding of CNCF topics.
   - For full details of each dataset, please visit the [Wiki Page of Hugging Face Datasets Documentation](https://github.com/amosproj/amos2024ss08-cloud-native-llm/wiki/Hugging-Face-Datasets-Documentation).
 
 
