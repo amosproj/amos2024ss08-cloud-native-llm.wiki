@@ -88,6 +88,23 @@ This dataset is available under the MIT license.
 
 - [Hugging Face Dataset Page](https://huggingface.co/datasets/Kubermatic/Merged_QAs)
 
+# 5. Q&A Dataset for Benchmarking DeepCNCF
+
+This is a question-and-answer dataset using multiple-choice questions created for benchmarking our DeepCNCF LLM. Since there is no reliable LLM benchmark specified for CNCF projects we decided to use it to measure the performance of our model based on its performance on these questions. 
+This dataset was gathered from openly available online courses about CNCF projects. So they are created by humans to measure students' understanding from these projects and could be a good measure to test knowledge of our model about CNCF topics.
+
+## Description
+It includes the following two columns:
+1. **Question**: Multiple choice questions..
+2. **Answer**: The corresponding answer to the question. Could have several correct answer(for example: a,b,d)
+
+## License
+This dataset is available under the MIT license.
+
+## Links
+
+- [Hugging Face Dataset Page](https://huggingface.co/datasets/Kubermatic/Benchmark-Questions)
+
 
 
 
