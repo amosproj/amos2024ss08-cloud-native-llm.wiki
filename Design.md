@@ -35,6 +35,15 @@ The user can interact with the LLM via the ChatUI, asking CNCF related questions
   - UploadedUnifiedData: file containing the unified extracted data uploaded to the huggingface repository
   - download_from_huggingface.py: script for downloading the data from the huggingface repository
   - UploadedQ&ADataset: file containing the Q&A dataset used for training
+
+- ### Hugging Face Dataset: The project uses Hugging Face datasets to store and manage the collected and transformed data. 
+  - cncf-raw-data-for-llm-training Dataset: This dataset comprises MD and PDF content from CNCF project repositories, formatted in JSON with metadata for training large language models (LLMs).
+  - stackoverflow_QAs Dataset: This dataset includes Q&A pairs extracted from StackOverflow for CNCF projects, categorized by project name.
+  - cncf-qa-dataset-for-llm-tuning Dataset: This dataset is formatted for LLM fine-tuning with QA-style data extracted from CNCF project PDFs and MDs, featuring questions, answers, and categorized metadata.
+  - Merged_QAs Dataset: Combines Q&A pairs from stackoverflow_QAs and cncf-qa-dataset-for-llm-tuning. Used for diverse LLM fine-tuning with technical Q&As.
+  - For full details of each dataset, please visit the [Wiki Page of Hugging Face Datasets Documentation](https://github.com/amosproj/amos2024ss08-cloud-native-llm/wiki/Hugging-Face-Datasets-Documentation).
+
+
 - ### Data Format Transformation Pipeline: pipeline that is used to transform the unified data into a Q&A data format using an llm for creating question/answer pairs
   - DownloadedUnifiedData: file containing the unified extracted data downloaded to the machine where the data format transformation pipeline is executed
   - ExistingLLM: LLM that is used as a base model for the CNCF model (e.g. Google GEMMA)
