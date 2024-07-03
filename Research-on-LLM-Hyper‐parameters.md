@@ -87,4 +87,4 @@ Is nothing new, just like dropout in neural networks. It removes portion of weig
 **Range**: [0 - **0.1**]
 Source: https://www.entrypointai.com/blog/lora-fine-tuning/
 
-Original assignee: anosh-ar 
+- **Original Assignee**: anosh-ar
