@@ -86,3 +86,5 @@ When the weight changes are added back into the original model weights, they are
 Is nothing new, just like dropout in neural networks. It removes portion of weights to help model come out of local minima.
 **Range**: [0 - **0.1**]
 Source: https://www.entrypointai.com/blog/lora-fine-tuning/
+
+Original assignee: anosh-ar 
