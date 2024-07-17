@@ -1,7 +1,7 @@
 This wiki contains additional information for the DeepCNCF project. 
 
 ## 🔍 Navigation
-- **[Build-Deploy-documentation](../../wiki/Build-Deploy-documentation)** comprehensive guide on building and deploying the project
+- **[Build-Deploy-documentation](../wiki/Build-Deploy-documentation)** comprehensive guide on building and deploying the project
 - **[Conduct Large Language Base Model Selection Process](../../wiki/Conduct-Large-Language-Base-Model-Selection-Process)** results of researching a suitable model
 - **[Design](../../wiki/Design)** software architecture and design choices
 - **[Hugging Face Datasets Documentation](../../wiki/Hugging-Face-Datasets-Documentation)** documentation of created datasets
